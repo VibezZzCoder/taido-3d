@@ -9,6 +9,7 @@ Study Taido in 3D, move by move.
 ## What it does
 
 - Pick from 222 moves and forms in the three Taido Kyohan volumes: courtesy, stances, kamae, footwork, techniques, breathing and all 19 hokei.
+- Train in the dojo or on a mirror lake, and switch with a tap.
 - Walk round the figure. Drag to orbit, pinch or scroll to zoom.
 - Play it slowly, step through it count by count, and turn on the trail to see the path.
 - Open the checklist to see each move measured against the book's rules, with the page to go back to.
